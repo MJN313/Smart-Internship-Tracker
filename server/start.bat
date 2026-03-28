@@ -1,0 +1,3 @@
+@echo off
+echo Starting Internship Tracker Server...
+node index.js

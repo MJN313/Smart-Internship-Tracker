@@ -1,0 +1,3 @@
+@echo off
+echo Starting Internship Tracker Client...
+npm start
